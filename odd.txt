@@ -1,0 +1,8 @@
+Certified threshold [1.4916931905014456 +/- 1.10e-17]
+I, g, threshold 0.365833887666797 0.161283275244983 1.49169319050145
+4097 scaled trial and reference -0.179542 -0.130622
+16385 scaled trial and reference -0.161385 -0.130622
+65537 scaled trial and reference -0.149666 -0.130622
+4097 scaled trial and reference 0.142767 0.194863
+16385 scaled trial and reference 0.162901 0.194863
+65537 scaled trial and reference 0.175175 0.194863
